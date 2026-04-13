@@ -2,7 +2,6 @@ import { useFetchProjects } from "./fetchProjects";
 
 const Projects = () => {
   const { projects, loading } = useFetchProjects();
-  console.log(projects);
 
   return (
     <section className="projects">
